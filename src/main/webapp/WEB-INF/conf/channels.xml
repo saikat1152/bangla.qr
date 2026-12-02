@@ -1,0 +1,86 @@
+<?xml version="1.0" ?>
+<!-- DOCTYPE CHANNEL SYSTEM "../dtd/channel.dtd" -->
+
+<!-- GLOBUS Connector communications channels definitions -->
+<!-- I&A Department 2002 -->
+
+<CHANNELS>
+	<CHANNEL>
+		<NAME>ISOLIST</NAME>
+		<TIMEOUT>60</TIMEOUT>
+		<ADAPTER>
+			<TYPE>tcp</TYPE>
+			<PORT>9058</PORT>
+			<SUPPLIER>
+				<INITIATOR>
+					<HOSTNAME>172.18.18.64</HOSTNAME>
+				</INITIATOR>
+			</SUPPLIER>
+			<CONSUMER>
+				<MAX_SESSION>5</MAX_SESSION>
+				<ACCEPTOR>
+					<BACKLOG>30</BACKLOG>
+				</ACCEPTOR>
+			</CONSUMER>
+		</ADAPTER>
+	</CHANNEL>
+	<!-- <CHANNEL>
+		<NAME>ISOLIST</NAME>
+		<TIMEOUT>60</TIMEOUT>
+		<ADAPTER>
+			<TYPE>tcp</TYPE>
+			<PORT>7020</PORT>
+			<SUPPLIER>
+				<INITIATOR>
+					<HOSTNAME>10.180.10.101</HOSTNAME>
+				</INITIATOR>
+			</SUPPLIER>
+			<CONSUMER>
+				<MAX_SESSION>5</MAX_SESSION>
+				<ACCEPTOR>
+					<BACKLOG>30</BACKLOG>
+				</ACCEPTOR>
+			</CONSUMER>
+		</ADAPTER>
+	</CHANNEL> -->
+
+	 <CHANNEL>
+         <NAME>ISOLIVE</NAME>
+        <TIMEOUT>30</TIMEOUT>
+        <ADAPTER>
+            <TYPE>tcp</TYPE>
+            <PORT>9065</PORT>
+            <SUPPLIER>
+                <INITIATOR>
+                    <HOSTNAME>192.168.171.76</HOSTNAME>
+                </INITIATOR>
+            </SUPPLIER>
+            <CONSUMER>
+                <MAX_SESSION>5</MAX_SESSION>
+                <ACCEPTOR>
+                    <BACKLOG>30</BACKLOG>
+                </ACCEPTOR>
+            </CONSUMER>
+        </ADAPTER>
+    </CHANNEL>
+
+	<!-- <CHANNEL>
+		<NAME>ISOLIVE</NAME>
+		<TIMEOUT>60</TIMEOUT>
+		<ADAPTER>
+			<TYPE>tcp</TYPE>
+			<PORT>9066</PORT>
+			<SUPPLIER>
+				<INITIATOR>
+					<HOSTNAME>192.168.171.76</HOSTNAME>
+				</INITIATOR>
+			</SUPPLIER>
+			<CONSUMER>
+				<MAX_SESSION>5</MAX_SESSION>
+				<ACCEPTOR>
+					<BACKLOG>30</BACKLOG>
+				</ACCEPTOR>
+			</CONSUMER>
+		</ADAPTER>
+	</CHANNEL> -->
+</CHANNELS>
